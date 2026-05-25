@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Don't ignore the generated route tree - it should be committed
+# src/routeTree.gen.ts
